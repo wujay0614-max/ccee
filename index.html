@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新北市立宥頡高級中學 - 首頁</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 15px 5%;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+            position: relative;
+        }
+
+        .logo {
+            width: 120px; /* Adjusted logo size */
+            height: auto;
+            margin-right: 20px;
+        }
+
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            margin-right: auto; /* Pushes list to the right */
+        }
+
+        .title a {
+            color: #3544b1;
+            font-size: 2.5em; /* Adjusted font size */
+            text-decoration: none;
+            font-weight: bold;
+            line-height: 1.2;
+        }
+
+        .title2 {
+            color: #3544b1;
+            font-size: 0.9em; /* Adjusted font size */
+            margin-top: 5px;
+        }
+
+        .main-nav {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            gap: 25px; /* Spacing between nav items */
+            font-size: 1.1em; /* Adjusted font size */
+            flex-wrap: wrap; /* Allow nav items to wrap */
+            justify-content: flex-end; /* Align to the right */
+        }
+
+        .main-nav li a {
+            color: #3544b1;
+            text-decoration: none;
+            padding: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        .main-nav li a:hover {
+            color: #5a68d8;
+        }
+
+        main {
+            padding: 30px 5%;
+            background-color: #f7f7f9;
+        }
+
+        .image-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #b5b5f9;
+            padding: 30px 0;
+            flex-wrap: wrap; /* Allow images to wrap */
+        }
+
+        .image-gallery img {
+            max-width: 380px; /* Max width for images */
+            height: 250px; /* Fixed height for consistency */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        footer {
+            background-color: #2c3e50; /* Darker footer */
+            color: #ecf0f1;
+            padding: 20px 5%;
+            font-size: 0.9em;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        footer a {
+            color: #a2d2ff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #ecf0f1;
+            text-decoration: underline;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 992px) {
+            .main-nav {
+                justify-content: center;
+                margin-top: 15px;
+            }
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .header-content {
+                margin-right: 0;
+                text-align: center;
+                width: 100%;
+                margin-bottom: 15px;
+            }
+            .title a {
+                font-size: 2em;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .title a {
+                font-size: 1.8em;
+            }
+            .main-nav {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+            .image-gallery img {
+                max-width: 90%;
+                height: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 10px 3%;
+            }
+            .logo {
+                width: 100px;
+            }
+            .title a {
+                font-size: 1.5em;
+            }
+            .title2 {
+                font-size: 0.8em;
+            }
+            .main-nav li a {
+                font-size: 1em;
+            }
+            .image-gallery {
+                padding: 20px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="photo/school.png" alt="宥頡高中校徽" class="logo">
+        <div class="header-content">
+            <h1 class="title"><a href="school.html">新北市立宥頡高級中學</a></h1>
+            <h2 class="title2">New Taipei Municipal Youjie Senior High School</h2>
+        </div>
+        <nav>
+            <ul class="main-nav">
+                <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">常用連結</a></li>
+                <li><a href="my self.html">認識宥頡</a></li>
+                <li><a href="people.html">行政單位</a></li>
+                <li><a href="student_data.html">學生資料</a></li> <!-- 新增的學生資料連結 -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="image-gallery">
+            <img src="photo/1.jpg" alt="宥頡高中校園一景">
+            <img src="photo/2.jpg" alt="宥頡高中教學大樓">
+            <img src="photo/3.jpg" alt="宥頡高中運動場">
+        </section>
+    </main>
+
+    <footer>
+        <p>地址：[宇宙太陽系地球亞洲台灣] | 電話：[0800000123]</p>
+        <p>電子郵件：[8787gmail.com]</p>
+        <p>
+            <a href="schedule.pdf" target="_blank">新的課表</a> | 
+            <a href="calendar.pdf" target="_blank">行事曆</a> | 
+            <a href="scholarship.pdf" target="_blank">獎學金公告</a>
+        </p>
+        <p>&copy; 2023 新北市立宥頡高級中學 版權所有</p>
+    </footer>
+</body>
+</html>
+--- END OF FILE school.html ---

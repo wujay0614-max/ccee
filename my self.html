@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新北市立宥頡高級中學 - 認識宥頡</title>
+<style>
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f8f9fa;
+color: #333;
+}
+header {
+        background-color: #ffffff;
+        padding: 15px 5%;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .logo {
+        width: 120px;
+        height: auto;
+        margin-right: 20px;
+    }
+
+    .header-content {
+        display: flex;
+        flex-direction: column;
+        margin-right: auto;
+    }
+
+    .title a {
+        color: #3544b1;
+        font-size: 2.5em;
+        text-decoration: none;
+        font-weight: bold;
+        line-height: 1.2;
+    }
+
+    .title2 {
+        color: #3544b1;
+        font-size: 0.9em;
+        margin-top: 5px;
+    }
+
+    .main-nav {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 25px;
+        font-size: 1.1em;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .main-nav li a {
+        color: #3544b1;
+        text-decoration: none;
+        padding: 5px 0;
+        transition: color 0.3s ease;
+    }
+
+    .main-nav li a:hover {
+        color: #5a68d8;
+    }
+
+    main {
+        background-color: #dbe4f1; /* Lighter blue/grey background */
+        padding: 40px 10%; /* Increased padding for better readability */
+        line-height: 1.8; /* Improved line spacing for long text */
+        font-size: 1.1em;
+    }
+
+    .school-history-title {
+        text-align: center;
+        font-size: 3em; /* Larger title for emphasis */
+        color: #2c3e50;
+        margin-bottom: 40px;
+        position: relative;
+        padding-bottom: 15px;
+    }
+
+    .school-history-title::after {
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: 80px;
+        height: 4px;
+        background-color: #3544b1;
+        border-radius: 2px;
+    }
+
+    .school-history-content {
+        background-color: #ffffff;
+        padding: 35px 40px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        text-align: justify; /* Justify text for a cleaner block appearance */
+        color: #3f51b5; /* Slightly darker blue text for content */
+        font-size: 1.15em;
+        letter-spacing: 0.5px;
+    }
+
+    .school-history-content p {
+        margin-bottom: 1.5em;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+        .main-nav {
+            justify-content: center;
+            margin-top: 15px;
+        }
+        header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .header-content {
+            margin-right: 0;
+            text-align: center;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .title a {
+            font-size: 2em;
+        }
+        main {
+            padding: 30px 7%;
+            font-size: 1em;
+        }
+        .school-history-title {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+        .school-history-content {
+            padding: 25px 30px;
+            font-size: 1.05em;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .title a {
+            font-size: 1.8em;
+        }
+        .main-nav {
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        .school-history-title {
+            font-size: 2em;
+        }
+        .school-history-content {
+            padding: 20px 25px;
+            font-size: 1em;
+        }
+    }
+
+    @media (max-width: 480px) {
+        header {
+            padding: 10px 3%;
+        }
+        .logo {
+            width: 100px;
+        }
+        .title a {
+            font-size: 1.5em;
+        }
+        .title2 {
+            font-size: 0.8em;
+        }
+        .main-nav li a {
+            font-size: 1em;
+        }
+        main {
+            padding: 20px 5%;
+        }
+        .school-history-title {
+            font-size: 1.8em;
+            margin-bottom: 25px;
+        }
+        .school-history-content {
+            padding: 15px 20px;
+        }
+    }
+</style>
+<main>
+    <h1> <a href="file:///C:/Users/aluran/OneDrive/%E6%A1%8C%E9%9D%A2/code/%E7%B6%B2%E9%A0%81/%E5%AE%A5%E9%A0%A1%E9%AB%98%E4%B8%ADai%20-%202/%E5%AE%A5%E9%A0%A1%E9%AB%98%E4%B8%AD/index.html">回首頁</a><h1>
+    <h3 class="school-history-title">校史</h3>
+    <div class="school-history-content">
+        <p>宥頡高中創校於民國43年（西元1954年），創辦人巫宥頡先生為戰後台灣著名的教育改革者、社會運動者與神秘學研究者。他一生致力於將東方傳統人文精神與現代科學教育融合，更在動盪時代中以教育為社會重建之根本。巫先生曾親赴日本、歐洲及東南亞各地，研究民俗、符咒與咒術學，並深受陰陽道與中國符籙術影響，確立了「知識即力量，信念即守護」的校訓。</p>
+
+        <p>宥頡高中校址位於舊台南郊區，據地方誌記載，此地曾為鄭成功訓練水師與設壇祭天之處，清代學者更記錄此地「每逢月圓，常見光影浮動，如軍陣列行」。日治時期，日本政府為穩固南台政局，曾派遣「特級咒術師」暗中調查此地靈脈，並於原址興建「臺南州實業補習所」，表面為教育設施，實則為研究台灣土著咒術與陰靈能量的秘密據點。二戰末期，日軍敗退前更曾於校區地下遺留大量封印裝置，至今仍未全數解開。</p>
+
+        <p>1949年，國民政府遷台，社會動盪、妖異橫行，巫宥頡先生接管此地後，親自主持鎮封儀式，並利用日本人留下的結界與符文，再結合中國五行風水，設計出目前宥頡高中校園結構，亦師亦咒、亦學亦陣，表面是教育機構，實際上亦為全台唯一被官方低調認可的咒術訓練場域。</p>
+
+        <p>最為人津津樂道的，莫過於2018年「澀谷事變」後引發的國際咒力動盪。當年10月，日本東京澀谷遭遇史無前例的咒靈暴走，全球咒術結界短暫崩潰，台灣亦受波及，南部數處能量點失控。唯有宥頡高中校園因結界完整、靈脈穩定，未受災害波及，甚至還派出當屆學生與教師遠赴日本支援，成為國際咒術同盟中唯一參與「澀谷事變善後行動」的高中代表。</p>
+
+        <p>然而，澀谷事變之後，全球對咒術的關注急速升高，也引來政府、軍方與跨國企業的干涉。許多咒術師遭監控、收編，或悄然消失。世界進入了名為「平靜」的時代——但真正的咒術界，則選擇潛伏於黑暗之中，逐步淡出人類社會的表層記憶。</p>
+
+        <p>2021年起，宥頡高中也配合國際咒術協議，關閉所有公開的咒術研究課程，將「咒術科」更名為「實驗生命倫理與能量場應用系」，全面轉入地下體系運作。學生若未覺醒咒力，將無法察覺校內任何異常。校園裡，曾經的「咒印塔」如今只是一座造型奇特的氣象觀測站；「靈紋教室」也被誤認為是舊建築結構教學用的模擬室。</p>
+
+        <p>直到今日，宥頡高中仍秉持巫宥頡先生「厚德載物、志遠行堅」的教育理念，表面上是南部一所歷史悠久的明星高中，內裡卻蘊藏著不為人知的咒術傳承與防線。</p>
+    </div>
+</main>

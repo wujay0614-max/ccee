@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新北市立宥頡高級中學 - 學生資料</title>
+<style>
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f8f9fa;
+color: #333;
+}
+header {
+        background-color: #ffffff;
+        padding: 15px 5%;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .logo {
+        width: 120px;
+        height: auto;
+        margin-right: 20px;
+    }
+
+    .header-content {
+        display: flex;
+        flex-direction: column;
+        margin-right: auto;
+    }
+
+    .title a {
+        color: #3544b1;
+        font-size: 2.5em;
+        text-decoration: none;
+        font-weight: bold;
+        line-height: 1.2;
+    }
+
+    .title2 {
+        color: #3544b1;
+        font-size: 0.9em;
+        margin-top: 5px;
+    }
+
+    .main-nav {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 25px;
+        font-size: 1.1em;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .main-nav li a {
+        color: #3544b1;
+        text-decoration: none;
+        padding: 5px 0;
+        transition: color 0.3s ease;
+    }
+
+    .main-nav li a:hover {
+        color: #5a68d8;
+    }
+
+    main {
+        padding: 40px 10%;
+        background-color: #eef1f5;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 2.5em;
+        color: #2c3e50;
+        margin-bottom: 40px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #3544b1;
+        display: inline-block;
+        width: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        position: relative;
+    }
+
+    .form-container, .student-list-container {
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        margin-bottom: 40px;
+    }
+
+    .form-container h4, .student-list-container h4 {
+        font-size: 1.8em;
+        color: #3544b1;
+        margin-top: 0;
+        margin-bottom: 25px;
+        border-bottom: 1px dashed #d0d8e4;
+        padding-bottom: 10px;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #555;
+        font-size: 1.1em;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="file"] {
+        width: calc(100% - 20px);
+        padding: 12px;
+        border: 1px solid #ced4da;
+        border-radius: 6px;
+        font-size: 1em;
+        box-sizing: border-box;
+    }
+
+    .form-group input[type="file"] {
+        padding: 8px; /* Adjust padding for file input */
+    }
+
+    .form-group button {
+        background-color: #3544b1;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        font-size: 1.1em;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .form-group button:hover {
+        background-color: #5a68d8;
+    }
+
+    #student-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); /* Responsive grid for students */
+        gap: 25px;
+    }
+
+    .student-card {
+        background-color: #f0f4f7;
+        border-radius: 8px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s ease;
+    }
+
+    .student-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .student-card img {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 10px;
+        border: 2px solid #3544b1;
+    }
+
+    .student-card p {
+        margin: 0;
+        font-weight: 600;
+        color: #2c3e50;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+        .main-nav {
+            justify-content: center;
+            margin-top: 15px;
+        }
+        header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .header-content {
+            margin-right: 0;
+            text-align: center;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .title a {
+            font-size: 2em;
+        }
+        main {
+            padding: 30px 7%;
+        }
+        .section-title {
+            font-size: 2em;
+        }
+        .form-container h4, .student-list-container h4 {
+            font-size: 1.5em;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .title a {
+            font-size: 1.8em;
+        }
+        .main-nav {
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        .section-title {
+            font-size: 1.8em;
+        }
+        main {
+            padding: 25px 5%;
+        }
+        .form-container h4, .student-list-container h4 {
+            font-size: 1.3em;
+        }
+        #student-list {
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        header {
+            padding: 10px 3%;
+        }
+        .logo {
+            width: 100px;
+        }
+        .title a {
+            font-size: 1.5em;
+        }
+        .title2 {
+            font-size: 0.8em;
+        }
+        .main-nav li a {
+            font-size: 1em;
+        }
+        .section-title {
+            font-size: 1.6em;
+            margin-bottom: 30px;
+        }
+        main {
+            padding: 20px 3%;
+        }
+        .form-container, .student-list-container {
+            padding: 20px;
+        }
+        .form-group input[type="text"],
+        .form-group input[type="file"] {
+            width: calc(100% - 10px);
+            padding: 10px;
+        }
+        .form-group button {
+            padding: 10px 20px;
+            font-size: 1em;
+        }
+        #student-list {
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+        }
+        .student-card img {
+            width: 60px;
+            height: 60px;
+        }
+    }
+</style>
+<main>
+    <h3 class="section-title">學生資料</h3>
+
+    <section class="form-container">
+        <h4>填寫學生資料</h4>
+        <form id="student-form">
+            <div class="form-group">
+                <label for="student-name">姓名：</label>
+                <input type="text" id="student-name" required placeholder="請輸入您的姓名">
+            </div>
+            <div class="form-group">
+                <label for="student-photo">照片 (可選)：</label>
+                <input type="file" id="student-photo" accept="image/*">
+            </div>
+            <div class="form-group">
+                <button type="submit">提交資料</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="student-list-container">
+        <h4>已登錄學生列表 (<span id="student-count">0</span>/100)</h4>
+        <div id="student-list">
+            <!-- 學生資料將在此處動態載入 -->
+        </div>
+    </section>
+</main>
+    <h1> <a href="file:///C:/Users/aluran/OneDrive/%E6%A1%8C%E9%9D%A2/code/%E7%B6%B2%E9%A0%81/%E5%AE%A5%E9%A0%A1%E9%AB%98%E4%B8%ADai%20-%202/%E5%AE%A5%E9%A0%A1%E9%AB%98%E4%B8%AD/index.html">回首頁</a><h1></h1>
+<script>
+    const studentForm = document.getElementById('student-form');
+    const studentNameInput = document.getElementById('student-name');
+    const studentPhotoInput = document.getElementById('student-photo');
+    const studentListDiv = document.getElementById('student-list');
+    const studentCountSpan = document.getElementById('student-count');
+    const MAX_STUDENTS = 100;
+    const DEFAULT_PHOTO = 'photo/default_student.png'; // 請準備一張預設頭像圖片
+
+    let students = JSON.parse(localStorage.getItem('students')) || [];
+
+    // 檢查預設照片是否存在，如果不存在則顯示一個。
+    // 實際使用時，建議讓用戶提供一張預設照片在 'photo/' 資料夾中
+    // 這裡會顯示一個提示。
+    function checkDefaultPhoto() {
+        const img = new Image();
+        img.src = DEFAULT_PHOTO;
+        img.onload = () => {}; // Photo exists
+        img.onerror = () => {
+            console.warn(`Default photo not found at ${DEFAULT_PHOTO}. Please create it or update the path.`);
+            // Fallback to a generic image if default is missing
+            DEFAULT_PHOTO = 'data:image/svg+xml;charset=UTF-8,%3Csvg width%3D%2280%22 height%3D%2280%22 viewBox%3D%220 0 80 80%22 fill%3D%22none%22 xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ccircle cx%3D%2240%22 cy%3D%2240%22 r%3D%2235%22 fill%3D%22%23E0E0E0%22%2F%3E%3Cpath d%3D%22M25 55L40 35L55 55H25Z%22 fill%3D%22%239E9E9E%22%2F%3E%3Ccircle cx%3D%2240%22 cy%3D%2225%22 r%3D%2210%22 fill%3D%22%239E9E9E%22%2F%3E%3C%2Fsvg%3E';
+        };
+    }
+    checkDefaultPhoto();
+
+
+    function renderStudents() {
+        studentListDiv.innerHTML = '';
+        students.forEach((student, index) => {
+            const studentCard = document.createElement('div');
+            studentCard.classList.add('student-card');
+            
+            const img = document.createElement('img');
+            img.src = student.photo || DEFAULT_PHOTO;
+            img.alt = student.name;
+            img.onerror = function() {
+                this.src = DEFAULT_PHOTO; // 如果圖片載入失敗，顯示預設圖片
+            };
+
+            const p = document.createElement('p');
+            p.textContent = student.name;
+
+            studentCard.appendChild(img);
+            studentCard.appendChild(p);
+            studentListDiv.appendChild(studentCard);
+        });
+        studentCountSpan.textContent = students.length;
+    }
+
+    studentForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        if (students.length >= MAX_STUDENTS) {
+            alert(`學生人數已達上限 ${MAX_STUDENTS} 人，無法再新增。`);
+            return;
+        }
+
+        const name = studentNameInput.value.trim();
+        if (!name) {
+            alert('請輸入學生姓名！');
+            return;
+        }
+
+        const newStudent = { name: name, photo: '' };
+
+        const file = studentPhotoInput.files[0];
+        if (file) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                newStudent.photo = e.target.result;
+                addStudentAndRender(newStudent);
+            };
+            reader.readAsDataURL(file); // 將圖片讀取為 Base64 字串
+        } else {
+            addStudentAndRender(newStudent);
+        }
+    });
+
+    function addStudentAndRender(student) {
+        students.push(student);
+        localStorage.setItem('students', JSON.stringify(students));
+        renderStudents();
+        studentNameInput.value = ''; // 清空姓名輸入框
+        studentPhotoInput.value = ''; // 清空檔案選擇
+    }
+
+    // 初始化時顯示已有的學生資料
+    renderStudents();
+</script>
